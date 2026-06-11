@@ -1,0 +1,12 @@
+{
+  "name": "team-x-test-task",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass scss/style.scss css/style.css --style=expanded --no-source-map",
+    "watch": "sass scss/style.scss css/style.css --style=expanded --no-source-map --watch"
+  },
+  "devDependencies": {
+    "sass": "^1.89.2"
+  }
+}

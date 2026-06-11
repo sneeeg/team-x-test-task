@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>10X Test Task</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <img class="page-decor page-decor--dots" src="assets/images/dots.svg" alt="" aria-hidden="true" />
+    <img class="page-decor page-decor--shapes" src="assets/images/shapes.svg" alt="" aria-hidden="true" />
+    <img class="page-decor page-decor--shapes-small" src="assets/images/shapes-2.svg" alt="" aria-hidden="true" />
+
+    <main class="courses" aria-labelledby="courses-title">
+      <div class="courses__container">
+        <header class="courses__header">
+          <p class="courses__eyebrow">Enjoy your studying!</p>
+          <h1 class="courses__title" id="courses-title">Our online courses</h1>
+        </header>
+
+        <section class="courses__catalog" aria-label="Course catalog">
+          <div class="courses__toolbar">
+            <nav class="courses__filters" aria-label="Course categories" data-filters></nav>
+
+            <label class="courses__search">
+              <span class="courses__search-label">Search course</span>
+              <input
+                class="courses__search-input"
+                type="search"
+                name="search"
+                placeholder="Search course..."
+                autocomplete="off"
+                data-search
+              />
+              <span class="courses__search-icon" aria-hidden="true"></span>
+            </label>
+          </div>
+
+          <div class="courses__grid" data-courses aria-live="polite"></div>
+
+          <p class="courses__empty" hidden data-empty>
+            No courses found
+          </p>
+
+          <button class="courses__load" type="button" data-load-more>
+            <img src="/assets/images/convert.svg" alt="convert">
+            <span>Load more</span>
+          </button>
+        </section>
+      </div>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
